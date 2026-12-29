@@ -20,6 +20,22 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&family=Hanken+Grotesk:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="pagina.css">
+<!-- Contador de visitas do Google. Só conta na página publicada. -->
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments)}
+if(location.hostname==='dralexpaulo.github.io'){
+  const g=document.createElement('script');
+  g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id=G-W0LJ6KCWFB';
+  document.head.append(g);
+  gtag('js',new Date());
+  gtag('config','G-W0LJ6KCWFB',{allow_google_signals:false,allow_ad_personalization_signals:false});
+  // Conta cada toque em um botão que abre o WhatsApp.
+  document.addEventListener('click',e=>{
+    if(e.target.closest('a[href^="https://wa.me/"]'))gtag('event','toque_whatsapp',{transport_type:'beacon'});
+  });
+}
+</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -411,6 +427,7 @@
 
 <footer>
   <p>Dr. Alex Paulo, cirurgião-dentista, <span class="junto">CRO-DF 13994.</span> <a href="https://www.instagram.com/dralexpaulo/" rel="noopener">Instagram</a></p>
+  <p>Esta página usa o Google Analytics para contar visitas.</p>
 </footer>
 
 <div class="fixo" id="fixo"><a class="zap" data-zap="geral" href="https://wa.me/5561991485695">Marcar avaliação</a></div>
