@@ -57,6 +57,14 @@ main>section+section{margin-top:-1px}
 .real li a:focus-visible{outline-offset:-6px;outline-width:3px}
 .real li img{height:57.6vw;object-fit:cover}
 
+/* ---------- caso em destaque ---------- */
+.destaque{background:var(--estudio);color:var(--claro);padding-top:56px}
+.destaque .texto{padding:36px var(--lado) 88px}
+.destaque h2{color:var(--claro);font-size:15.4vw;line-height:.92;letter-spacing:-.034em;text-wrap:balance}
+.destaque .texto p{margin-top:24px;font-size:21px;line-height:1.42;max-width:26em}
+.destaque .zap{margin-top:32px}
+.destaque .mais a{color:var(--claro);display:inline-block;padding:10px 0}
+
 /* ---------- exame de imagem ---------- */
 .exame{background:var(--jaleco)}
 .exame .texto{padding:40px var(--lado) 72px}
@@ -281,6 +289,11 @@ footer{background:var(--estudio);color:var(--claro2);padding:0 var(--lado) 112px
   .real li img{height:100%}
   .real .nome{position:absolute;inset:auto 0 0;background:linear-gradient(transparent,rgba(5,4,7,.5) 42%,rgba(5,4,7,.9));padding:44px 20px 20px;font-size:clamp(28px,2.3vw,38px)}
   .real li:nth-child(4n+1) .nome{padding-left:var(--lado)}
+  .destaque{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);align-items:center;padding-top:0}
+  .destaque .texto{padding:96px var(--lado) 96px clamp(24px,4vw,72px)}
+  .destaque h2{font-size:min(7.6vw,146px)}
+  .destaque .par{--borda:var(--lado);max-height:100svh;width:100%}
+  .destaque .texto p{font-size:23px}
 
   .exame{background:#1B1915}
   .exame img{height:clamp(500px,46vw,760px);object-fit:cover;object-position:0 100%}
